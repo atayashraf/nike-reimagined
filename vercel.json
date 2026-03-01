@@ -4,6 +4,7 @@
         {"src": "/womens", "dest":"/"},
         {"src": "/kids", "dest":"/"},
         {"src": "/cart", "dest":"/"},
+        {"src": "/contact", "dest":"/"},
         {"src": "/products/:productId", "dest":"/"}
     ]
 }
